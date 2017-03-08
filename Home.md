@@ -22,5 +22,3 @@ Project Pancake is out attempt at a pancake printer. The goal was have the user 
 The largest issue with this design is the lack of a proper frame for carrying the print head. Given more time and better resources a better implementation would be easy.
 
 There is an unsolved issue with the motor drivers (potentially) where one of the motors refuses to change direction and there is some bleed over from the signal to the other motor. We have not had the time to pursue the issue or find any solutions yet. We recommend using a breadboard and carefully laying out the wires and testing before doing any sort of soldering.
-
-<h2>Acknowledgements</h2>
